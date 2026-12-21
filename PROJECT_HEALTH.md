@@ -18,7 +18,7 @@
 
 Feature policy, DTO mapping, routes, ViewModels, and UI remain in the app. The app does not create
 local package mirrors or speculative infrastructure layers. The canonical MVVMExample overlay is
-`/Users/Artem/.zenflow/worktrees/documentation-vault/apps/MVVMExample/project-rules.md`.
+`/Users/Artem/.zenflow/worktrees/documentation-vault/KB/apps/MVVMExample/project-rules.md`.
 
 ## Verification
 

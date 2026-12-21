@@ -3,7 +3,7 @@
 ## Authority
 
 Start with the canonical global-rules bootstrap in `AGENTS.md`, then read the MVVMExample overlay
-at `/Users/Artem/.zenflow/worktrees/documentation-vault/apps/MVVMExample/project-rules.md` when the
+at `/Users/Artem/.zenflow/worktrees/documentation-vault/KB/apps/MVVMExample/project-rules.md` when the
 task concerns this app. Do not use the local historical documentation tree as a startup route.
 
 ## Current Shape
@@ -21,5 +21,5 @@ screenshots, Instruments, archive, and signing remain user-owned unless separate
 ## Documentation Boundaries
 
 - Reusable policy is loaded from the canonical vault through the bootstrap.
-- Durable MVVMExample decisions and exceptions belong in `apps/MVVMExample/` in that vault.
+- Durable MVVMExample decisions and exceptions belong in `KB/apps/MVVMExample/` in that vault.
 - Local legacy material is recovery-only and must not be copied back into active policy.
